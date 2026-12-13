@@ -11,7 +11,7 @@ const leftList = [
 ];
 
 const rightList = [
-  "Locaion Scouting",
+  "Location Scouting",
   "Costume Design",
   "Set Construction",
   "Budget Tracking",

@@ -9222,7 +9222,7 @@ const styles = StyleSheet.create({
 
 ```
 
-# src/components/scripts/ScriptLis.tsx
+# src/components/scripts/ScriptList.tsx
 ```
 
 ```
@@ -9561,7 +9561,7 @@ const styles = StyleSheet.create({
         flex: 1,
         color: colors.text,
         fontSize: 13,
-        outlineStyle: "none",
+        // outlineStyle: "none",
     },
 });
 
