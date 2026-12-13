@@ -1,5 +1,5 @@
 
-import { View, TextInput, StyleSheet } from "react-native";
+import { View, Text, TextInput, StyleSheet } from "react-native";
 import { colors, radius } from "@/constants/theme";
 
 type SearchInputProps = {
@@ -28,8 +28,6 @@ export default function SearchInput({
         </View>
     );
 }
-
-import { Text } from "react-native";
 
 const styles = StyleSheet.create({
     container: {

@@ -12,7 +12,7 @@ import {
     Alert,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { Link, router } from "expo-router";
+import { Link } from "expo-router";
 import Footer from "@/components/layout/footer";
 
 export default function Register() {
