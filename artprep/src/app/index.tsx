@@ -1,7 +1,8 @@
 import { Text, View, StyleSheet, ScrollView, useWindowDimensions } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { Link } from "expo-router"
+import { Link } from "expo-router";
 import Footer from "@/components/layout/footer";
+import { colors } from "@/constants/theme";
 
 const leftList = [
   "Production Design",
@@ -11,13 +12,13 @@ const leftList = [
 ];
 
 const rightList = [
-  "Locaion Scouting",
+  "Location Scouting",
   "Costume Design",
   "Set Construction",
   "Budget Tracking",
 ];
 
-export default function Index() {
+export default function Home() {
   const { width } = useWindowDimensions();
   const isDesktop = width >= 760;
 
@@ -54,7 +55,7 @@ export default function Index() {
                   !isDesktop && styles.mobileHeroText,
                 ]}
               >
-                Something For The <br></br>
+                Something For The{"\n"}
                 Art Department
               </Text>
             </View>
@@ -107,7 +108,7 @@ export default function Index() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#0b0b0b",
+    backgroundColor: colors.background,
   },
 
   scrollContent: {
@@ -126,13 +127,13 @@ const styles = StyleSheet.create({
   },
 
   logo: {
-    color: "#FFFFFF",
+    color: colors.white,
     fontSize: 26,
     fontWeight: "bold",
   },
 
   login: {
-    color: "#FFFFFF",
+    color: colors.white,
     fontSize: 24,
     fontWeight: "bold",
     textDecorationLine: "none",

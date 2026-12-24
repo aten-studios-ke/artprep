@@ -8,6 +8,14 @@ export const colors = {
     primary: "#168BCB",
     primaryDark: "#116C9D",
 
+    card: "#FFFFFF",
+    cardBorder: "#EEEEEE",
+    textOnCard: "#111111",
+    textLabel: "#222222",
+    inputText: "#111111",
+    placeholder: "#999999",
+    subtleText: "#888888",
+
     text: "#FFFFFF",
     textSecondary: "#AAAAAA",
     textMuted: "#777777",
@@ -36,6 +44,7 @@ export const radius = {
     md: 6,
     lg: 10,
     xl: 16,
+    card: 50,
     full: 999,
 };
 
