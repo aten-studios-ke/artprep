@@ -3,6 +3,7 @@ import { Alert, Pressable, StyleSheet, Text, TextInput, View } from "react-nativ
 import { Link } from "expo-router";
 import AuthScreen from "@/components/auth/AuthScreen";
 import { authStyles } from "@/styles/auth";
+import { colors } from "@/constants/theme";
 
 export default function Login() {
   const [email, setEmail] = useState("");
@@ -38,7 +39,7 @@ export default function Login() {
             <TextInput
               style={authStyles.input}
               placeholder="Enter your email"
-              placeholderTextColor="#999999"
+              placeholderTextColor={colors.placeholder}
               value={email}
               onChangeText={setEmail}
               keyboardType="email-address"
@@ -53,7 +54,7 @@ export default function Login() {
               <TextInput
                 style={authStyles.passwordInput}
                 placeholder="Enter your password"
-                placeholderTextColor="#999999"
+                placeholderTextColor={colors.placeholder}
                 value={password}
                 onChangeText={setPassword}
                 secureTextEntry={!showPassword}
@@ -104,7 +105,7 @@ const styles = StyleSheet.create({
     marginBottom: 25,
   },
   forgotPassword: {
-    color: "#168BCB",
+    color: colors.primary,
     fontSize: 14,
   },
   dividerContainer: {
@@ -116,10 +117,10 @@ const styles = StyleSheet.create({
   divider: {
     flex: 1,
     height: 1,
-    backgroundColor: "#DDDDDD",
+    backgroundColor: colors.inputBorder,
   },
   dividerText: {
-    color: "#888888",
+    color: colors.subtleText,
     fontSize: 10,
     fontWeight: "bold",
   },
@@ -132,7 +133,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   googleButtonText: {
-    color: "#222222",
+    color: colors.textLabel,
     fontSize: 14,
     fontWeight: "600",
   },

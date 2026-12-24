@@ -13,6 +13,8 @@ export const colors = {
     textOnCard: "#111111",
     textLabel: "#222222",
     inputText: "#111111",
+    placeholder: "#999999",
+    subtleText: "#888888",
 
     text: "#FFFFFF",
     textSecondary: "#AAAAAA",

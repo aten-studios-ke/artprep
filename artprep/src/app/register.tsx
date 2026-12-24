@@ -3,6 +3,7 @@ import { Alert, Pressable, StyleSheet, Text, TextInput, View } from "react-nativ
 import { Link } from "expo-router";
 import AuthScreen from "@/components/auth/AuthScreen";
 import { authStyles } from "@/styles/auth";
+import { colors } from "@/constants/theme";
 
 export default function Register() {
   const [fullName, setFullName] = useState("");
@@ -56,7 +57,7 @@ export default function Register() {
             <TextInput
               style={authStyles.input}
               placeholder="Enter your full name"
-              placeholderTextColor="#999999"
+              placeholderTextColor={colors.placeholder}
               value={fullName}
               onChangeText={setFullName}
               autoCapitalize="words"
@@ -68,7 +69,7 @@ export default function Register() {
             <TextInput
               style={authStyles.input}
               placeholder="you@example.com"
-              placeholderTextColor="#999999"
+              placeholderTextColor={colors.placeholder}
               value={email}
               onChangeText={setEmail}
               keyboardType="email-address"
@@ -83,7 +84,7 @@ export default function Register() {
               <TextInput
                 style={authStyles.passwordInput}
                 placeholder="Create a password"
-                placeholderTextColor="#999999"
+                placeholderTextColor={colors.placeholder}
                 value={password}
                 onChangeText={setPassword}
                 secureTextEntry={!showPassword}
@@ -103,7 +104,7 @@ export default function Register() {
               <TextInput
                 style={authStyles.passwordInput}
                 placeholder="Confirm your password"
-                placeholderTextColor="#999999"
+                placeholderTextColor={colors.placeholder}
                 value={confirmPassword}
                 onChangeText={setConfirmPassword}
                 secureTextEntry={!showConfirmPassword}
@@ -146,7 +147,7 @@ export default function Register() {
 
 const styles = StyleSheet.create({
   passwordHint: {
-    color: "#888888",
+    color: colors.subtleText,
     fontSize: 11,
     marginBottom: 24,
   },
@@ -158,11 +159,11 @@ const styles = StyleSheet.create({
     gap: 5,
   },
   loginText: {
-    color: "#777777",
+    color: colors.textMuted,
     fontSize: 13,
   },
   terms: {
-    color: "#999999",
+    color: colors.subtleText,
     fontSize: 11,
     lineHeight: 17,
     textAlign: "center",
